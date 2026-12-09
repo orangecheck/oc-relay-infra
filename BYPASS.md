@@ -1,6 +1,6 @@
 # BYPASS — every relay.ochk.io feature has a public-relay equivalent
 
-This file is the family's promise that **`relay.ochk.io` is never the only copy of anything**. Every client publishes each event to `relay.ochk.io` and to the public set — `nos.lol`, `relay.primal.net`, `relay.damus.io`, `nostr.oxtr.dev` — and every read path races them all. If `relay.ochk.io` disappeared tomorrow, every OC verifier in the field should still find and verify every OC envelope.
+This file is the family's promise that **`relay.ochk.io` is never the only copy of anything**. Every client publishes each event to `relay.ochk.io` and to the public set — `nos.lol`, `relay.primal.net`, `nostr.mom`, `nostr-01.yakihonne.com` — and every read path races them all. If `relay.ochk.io` disappeared tomorrow, every OC verifier in the field should still find and verify every OC envelope.
 
 **Today that promise does not hold.** Publishing to a public relay is not storage: on 2026-10-21 some refused what we sent and one kept none of what it accepted, which is why the set above changed that day (oc-claude `research/RELAY-COVERAGE-DECISIONS.md`). Measured 2026-10-07, 42 of the 52 family events on `relay.ochk.io` existed on none of the public relays the family then used; the 10 that survive are September OC Chat device records on damus. OC Vote's only poll had to be restored from a signed copy after `nos.lol` dropped it.
 

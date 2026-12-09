@@ -133,10 +133,10 @@ function run(input, env) {
 }
 
 describe('the relay gate.mjs reads', () => {
-    it("reads public relays where the apps write device records: published nostr-core 0.8.0's set without this relay", () => {
+    it("reads public relays where the apps write device records: nostr-core 0.9.1's set without this relay", () => {
         const source = readFileSync(join(here, 'gate.mjs'), 'utf8');
         const list = source.match(/OC_DIR_GATE_PUBLIC_RELAYS \?\? '([^']+)'/)?.[1];
-        assert.deepEqual(list?.split(','), ['wss://nos.lol', 'wss://relay.primal.net', 'wss://relay.damus.io', 'wss://nostr.oxtr.dev']);
+        assert.deepEqual(list?.split(','), ['wss://nos.lol', 'wss://relay.primal.net', 'wss://nostr.mom', 'wss://nostr-01.yakihonne.com']);
     });
 
 
