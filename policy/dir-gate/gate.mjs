@@ -18,8 +18,9 @@ const ESPLORA = (process.env.OC_DIR_GATE_ESPLORA || 'https://mempool.space/api')
 const RELAY = process.env.OC_DIR_GATE_RELAY || 'ws://127.0.0.1:7778';
 // Public relays read for bindings too: where the apps write device records, nostr-core
 // 0.8.4's and 0.9.1's DEFAULT_RELAYS without this relay. A v2 bind's original may sit on any of
-// them. Every nostr-core release wrote to nos.lol and relay.primal.net, so an original an older
-// app wrote to relay.damus.io or nostr.oxtr.dev, which are not read, sits on those two as well.
+// them. On 2026-12-09, over the 22 device slots this relay holds, every record relay.damus.io
+// or nostr.oxtr.dev held, which are not read, was also on this relay, nos.lol,
+// relay.primal.net and nostr-01.yakihonne.com.
 const PUBLIC_RELAYS = (process.env.OC_DIR_GATE_PUBLIC_RELAYS ?? 'wss://nos.lol,wss://relay.primal.net,wss://nostr.mom,wss://nostr-01.yakihonne.com')
     .split(',')
     .map((r) => r.trim())
